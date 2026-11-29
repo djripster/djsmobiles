@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T03:42:24.855Z",
+  "updatedAt": "2026-11-29T13:17:23.728Z",
   "items": [
     {
       "id": "samsung-global-newsroom-f50756d0e1d9a0aa",
@@ -22,28 +22,6 @@
         "google"
       ],
       "publishedAt": "2026-11-26T18:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "huawei-newsroom-e77e8179f9452f1d",
-      "headline": "Huawei Chronicles 30 Years of Wireless Innovation in a Documentary for the First Time",
-      "url": "https://www.huawei.com/en/news/2026/11/wireless-documentary",
-      "sourceId": "huawei-newsroom",
-      "brandIds": [
-        "huawei"
-      ],
-      "publishedAt": "2026-11-26T11:29:52.008Z",
-      "type": "standard"
-    },
-    {
-      "id": "huawei-newsroom-b4cb6bb438727107",
-      "headline": "Huawei Recognized as a Market Shaper in the November 2026 Gartner® Emerging Market Quadrant™ for AI Data Storage — Established Vendors",
-      "url": "https://www.huawei.com/en/news/2026/11/datastorage-gartner",
-      "sourceId": "huawei-newsroom",
-      "brandIds": [
-        "huawei"
-      ],
-      "publishedAt": "2026-11-26T09:46:06.240Z",
       "type": "standard"
     }
   ]
