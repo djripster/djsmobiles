@@ -1,28 +1,5 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T13:17:23.728Z",
-  "items": [
-    {
-      "id": "samsung-global-newsroom-f50756d0e1d9a0aa",
-      "headline": "Small Actions, Big Impact: Give Back This Holiday Season With the Samsung Global Goals App",
-      "url": "https://news.samsung.com/global/small-actions-big-impact-give-back-this-holiday-season-with-the-samsung-global-goals-app",
-      "sourceId": "samsung-global-newsroom",
-      "brandIds": [
-        "samsung"
-      ],
-      "publishedAt": "2026-11-26T21:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-282e77a7141f222e",
-      "headline": "Google: 15 years of investing in Colombia’s talent and future",
-      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/15-years-investing-colombia-talent-future/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-11-26T18:00:00.000Z",
-      "type": "standard"
-    }
-  ]
+  "updatedAt": "2026-11-29T21:43:02.007Z",
+  "items": []
 }
