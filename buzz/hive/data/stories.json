@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T03:22:55.083Z",
+  "updatedAt": "2026-11-30T15:17:39.367Z",
   "stories": [
+    {
+      "id": "google-news-a5b261eb143af56b",
+      "headline": "We're rolling out a new model training control for Search Services History.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-11-30T15:00:00.000Z",
+      "collectedAt": "2026-11-30T15:17:18.483Z",
+      "type": "standard"
+    },
     {
       "id": "samsung-global-newsroom-f50756d0e1d9a0aa",
       "headline": "Small Actions, Big Impact: Give Back This Holiday Season With the Samsung Global Goals App",

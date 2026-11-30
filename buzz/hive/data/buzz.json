@@ -1,5 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T03:22:55.122Z",
-  "items": []
+  "updatedAt": "2026-11-30T15:17:39.410Z",
+  "items": [
+    {
+      "id": "google-news-a5b261eb143af56b",
+      "headline": "Google: We're rolling out a new model training control for Search Services History.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-11-30T15:00:00.000Z",
+      "type": "standard"
+    }
+  ]
 }
