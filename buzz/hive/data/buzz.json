@@ -1,7 +1,106 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T06:46:59.701Z",
+  "updatedAt": "2026-12-02T04:21:18.791Z",
   "items": [
+    {
+      "id": "google-news-1119f4074fb064af",
+      "headline": "Google: 4 new updates in the Android 17 December release",
+      "url": "https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-01T19:00:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-81866ae5f18ba9a6",
+      "headline": "Google: December Android Drop: Share moments with tap to share, video maker, and more",
+      "url": "https://blog.google/products-and-platforms/platforms/android/android-drop-december-2026/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-01T19:00:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-1ab43233733107f9",
+      "headline": "Create polished videos out of your everyday clips in Google Photos.",
+      "url": "https://blog.google/products-and-platforms/products/photos/google-photos-video-maker/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-01T19:00:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-1be1db19a66d95c1",
+      "headline": "Google: Ask Family Link makes managing parental controls easier",
+      "url": "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-01T17:00:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-ba3d438b62d44e9e",
+      "headline": "Google: Look back at your year with YouTube Recap",
+      "url": "https://blog.google/products-and-platforms/products/youtube/youtube-recap-2026/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-01T17:00:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-4f1fa9c3938ccca9",
+      "headline": "Google: YouTube’s 2026 end-of-year lists are here",
+      "url": "https://blog.google/products-and-platforms/products/youtube/youtube-top-trends-creators-songs-2026/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-01T17:00:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-055d22012f22f68e",
+      "headline": "Google: CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-01T17:00:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-ac72115cece7b90c",
+      "headline": "Google: 4 artists debut works from our first Dataland residency",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/dataland-ai-artist-residency-plus-ultra/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-01T17:00:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-d7a421beeb4d2922",
+      "headline": "Google: Build your audience and measure performance with new Search updates",
+      "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-01T13:30:00.000Z",
+      "type": "standard"
+    },
     {
       "id": "google-news-2b09db3b9a062841",
       "headline": "Google: What this year’s Black Friday trends say about how people shop",
