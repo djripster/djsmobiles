@@ -1,7 +1,79 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T04:21:18.742Z",
+  "updatedAt": "2026-12-03T04:53:54.999Z",
   "stories": [
+    {
+      "id": "huawei-newsroom-9484201e7d6bbd20",
+      "headline": "Yalong River Hydropower Development Company, Ltd. and Huawei Jointly Win Emerging Solution Award in UN-led Global Call for Sustainable Industrial AI-Powered Solutions",
+      "url": "https://www.huawei.com/en/news/2026/12/unido-award",
+      "sourceId": "huawei-newsroom",
+      "brandIds": [
+        "huawei"
+      ],
+      "publishedAt": "2026-12-02T19:24:44.010Z",
+      "collectedAt": "2026-12-03T04:53:54.997Z",
+      "type": "standard"
+    },
+    {
+      "id": "huawei-newsroom-3366d2d7ed6a7bcf",
+      "headline": "Huawei Honors Over 70,000 Internal and Partner Employees as HarmonyOS Crosses 100-Million-Device Milestone",
+      "url": "https://www.huawei.com/en/news/2026/12/harmonyos-collective-achievement-award",
+      "sourceId": "huawei-newsroom",
+      "brandIds": [
+        "huawei"
+      ],
+      "publishedAt": "2026-12-02T17:35:43.555Z",
+      "collectedAt": "2026-12-03T04:53:54.997Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-7f006054e4be7769",
+      "headline": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-02T17:00:00.000Z",
+      "collectedAt": "2026-12-03T04:53:34.733Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-430f1452d0cb97f8",
+      "headline": "See what 14 builders are making with Gemini 4 models",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-02T17:00:00.000Z",
+      "collectedAt": "2026-12-03T04:53:34.734Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-0bc0a1b6674a29ff",
+      "headline": "We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-02T16:00:00.000Z",
+      "collectedAt": "2026-12-03T04:53:34.734Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-a476063f8ae2910f",
+      "headline": "6 tips to stay safe online and spot modern advertising scams",
+      "url": "https://blog.google/products/ads-commerce/how-to-spot-scam-ads/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-02T16:00:00.000Z",
+      "collectedAt": "2026-12-03T04:53:34.734Z",
+      "type": "standard"
+    },
     {
       "id": "google-news-1119f4074fb064af",
       "headline": "4 new updates in the Android 17 December release",
