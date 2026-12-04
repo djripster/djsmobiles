@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T14:43:16.742Z",
+  "updatedAt": "2026-12-04T22:28:14.478Z",
   "items": [
     {
       "id": "google-news-57452890ed81bae2",
@@ -154,17 +154,6 @@
         "google"
       ],
       "publishedAt": "2026-12-02T16:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-1119f4074fb064af",
-      "headline": "Google: 4 new updates in the Android 17 December release",
-      "url": "https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-01T19:00:00.000Z",
       "type": "standard"
     }
   ]
