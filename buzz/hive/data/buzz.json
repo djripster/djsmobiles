@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T14:16:44.472Z",
+  "updatedAt": "2026-12-05T22:16:29.972Z",
   "items": [
     {
       "id": "google-news-57452890ed81bae2",
@@ -99,61 +99,6 @@
         "google"
       ],
       "publishedAt": "2026-12-03T09:26:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "huawei-newsroom-3366d2d7ed6a7bcf",
-      "headline": "Huawei Honors Over 70,000 Internal and Partner Employees as HarmonyOS Crosses 100-Million-Device Milestone",
-      "url": "https://www.huawei.com/en/news/2026/12/harmonyos-collective-achievement-award",
-      "sourceId": "huawei-newsroom",
-      "brandIds": [
-        "huawei"
-      ],
-      "publishedAt": "2026-12-02T17:35:43.555Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-7f006054e4be7769",
-      "headline": "Google: Introducing Gemini 4 Live and Gemini 4 Live Translate",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-02T17:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-430f1452d0cb97f8",
-      "headline": "Google: See what 14 builders are making with Gemini 4 models",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-02T17:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-0bc0a1b6674a29ff",
-      "headline": "Google: We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia.",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/columbia-county-georgia/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-02T16:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-a476063f8ae2910f",
-      "headline": "Google: 6 tips to stay safe online and spot modern advertising scams",
-      "url": "https://blog.google/products/ads-commerce/how-to-spot-scam-ads/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-02T16:00:00.000Z",
       "type": "standard"
     }
   ]
