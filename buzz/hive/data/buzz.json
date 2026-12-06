@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T03:54:32.710Z",
+  "updatedAt": "2026-12-06T13:22:07.670Z",
   "items": [
     {
       "id": "google-news-57452890ed81bae2",
@@ -66,39 +66,6 @@
         "google"
       ],
       "publishedAt": "2026-12-03T14:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-84348ed192002314",
-      "headline": "Google: Supporting the U.S. government's guidance on post-quantum cryptography",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/post-quantum-cryptography-statement/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-03T12:54:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "huawei-newsroom-9484201e7d6bbd20",
-      "headline": "Yalong River Hydropower Development Company, Ltd. and Huawei Jointly Win Emerging Solution Award in UN-led Global Call for Sustainable Industrial AI-Powered Solutions",
-      "url": "https://www.huawei.com/en/news/2026/12/unido-award",
-      "sourceId": "huawei-newsroom",
-      "brandIds": [
-        "huawei"
-      ],
-      "publishedAt": "2026-12-03T10:40:07.001Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-8b8f6462ff9872df",
-      "headline": "Google: Stay ahead of culture with YouTube Insights.",
-      "url": "https://blog.google/products/ads-commerce/youtube-insights-launch/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-03T09:26:00.000Z",
       "type": "standard"
     }
   ]
