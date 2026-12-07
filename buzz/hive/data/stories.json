@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T21:49:09.639Z",
+  "updatedAt": "2026-12-07T03:24:04.708Z",
   "stories": [
     {
       "id": "google-news-57452890ed81bae2",
@@ -111,6 +111,30 @@
       "type": "standard"
     },
     {
+      "id": "samsung-global-newsroom-b986fcbd8e367a8d",
+      "headline": "[Invitation] Samsung Electronics To Unveil Wide Range of New Products for 2027 at ‘The First Look’",
+      "url": "https://news.samsung.com/global/invitation-samsung-electronics-to-unveil-wide-range-of-new-products-for-2027-at-the-first-look",
+      "sourceId": "samsung-global-newsroom",
+      "brandIds": [
+        "samsung"
+      ],
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "collectedAt": "2026-12-07T03:24:04.228Z",
+      "type": "standard"
+    },
+    {
+      "id": "samsung-global-newsroom-a67d64c19d7981a7",
+      "headline": "[Infographic] European Masterpieces From Kunsthistorisches Museum Vienna Come to Life on Samsung Art TVs",
+      "url": "https://news.samsung.com/global/infographic-european-masterpieces-from-kunsthistorisches-museum-vienna-come-to-life-on-samsung-art-tvs",
+      "sourceId": "samsung-global-newsroom",
+      "brandIds": [
+        "samsung"
+      ],
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "collectedAt": "2026-12-07T03:24:04.228Z",
+      "type": "standard"
+    },
+    {
       "id": "huawei-newsroom-3366d2d7ed6a7bcf",
       "headline": "Huawei Honors Over 70,000 Internal and Partner Employees as HarmonyOS Crosses 100-Million-Device Milestone",
       "url": "https://www.huawei.com/en/news/2026/12/harmonyos-collective-achievement-award",
@@ -144,6 +168,18 @@
       ],
       "publishedAt": "2026-12-02T17:00:00.000Z",
       "collectedAt": "2026-12-03T04:53:34.734Z",
+      "type": "standard"
+    },
+    {
+      "id": "samsung-global-newsroom-40309f1e88c4cbef",
+      "headline": "Samsung Electronics Launches Newsrooms in Denmark and Finland",
+      "url": "https://news.samsung.com/global/samsung-electronics-launches-newsrooms-in-denmark-and-finland",
+      "sourceId": "samsung-global-newsroom",
+      "brandIds": [
+        "samsung"
+      ],
+      "publishedAt": "2026-12-02T17:00:00.000Z",
+      "collectedAt": "2026-12-07T03:24:04.228Z",
       "type": "standard"
     },
     {
@@ -276,6 +312,18 @@
       ],
       "publishedAt": "2026-12-01T13:30:00.000Z",
       "collectedAt": "2026-12-02T04:20:58.460Z",
+      "type": "standard"
+    },
+    {
+      "id": "samsung-global-newsroom-f2c8871bf32166ba",
+      "headline": "FläktGroup Wins Trailblazer Award at 2026 Microsoft Supplier Prestige Awards",
+      "url": "https://news.samsung.com/global/flaktgroup-wins-trailblazer-award-at-2026-microsoft-supplier-prestige-awards",
+      "sourceId": "samsung-global-newsroom",
+      "brandIds": [
+        "samsung"
+      ],
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "collectedAt": "2026-12-07T03:24:04.228Z",
       "type": "standard"
     },
     {
