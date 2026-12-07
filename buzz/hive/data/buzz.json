@@ -1,5 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T03:24:04.834Z",
-  "items": []
+  "updatedAt": "2026-12-07T15:07:57.375Z",
+  "items": [
+    {
+      "id": "google-news-2894021de6112595",
+      "headline": "Relive your favorite 2026 moments with Google Photos Recap",
+      "url": "https://blog.google/products-and-platforms/products/photos/google-photos-recap-2026/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-07T14:00:00.000Z",
+      "type": "standard"
+    }
+  ]
 }
