@@ -1,7 +1,40 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T15:07:57.375Z",
+  "updatedAt": "2026-12-08T04:18:41.677Z",
   "items": [
+    {
+      "id": "google-news-e247d10d144848f4",
+      "headline": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-07T18:00:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-3a026163ed8f9d0d",
+      "headline": "Google: Fitbit Edge adds smarter workout controls, automatic bedtime mode, and more.",
+      "url": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-edge-december-2026-update/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-07T18:00:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-7c77d1e6424f6ad8",
+      "headline": "Google: Pomelli can now turn your photos and video clips into short promo videos.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-07T18:00:00.000Z",
+      "type": "standard"
+    },
     {
       "id": "google-news-2894021de6112595",
       "headline": "Relive your favorite 2026 moments with Google Photos Recap",
