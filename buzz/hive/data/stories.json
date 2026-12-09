@@ -1,7 +1,79 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T02:32:41.113Z",
+  "updatedAt": "2026-12-09T16:29:10.904Z",
   "stories": [
+    {
+      "id": "google-news-68198ff7b36f8691",
+      "headline": "We’re co-designing an AI research assistant for policymakers.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-09T17:00:00.000Z",
+      "collectedAt": "2026-12-09T16:28:50.125Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-3e0755fc39deac5b",
+      "headline": "Bringing the Gemini agent to businesses everywhere",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-09T14:30:00.000Z",
+      "collectedAt": "2026-12-09T16:28:50.126Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-db9f3e34b6a28288",
+      "headline": "Bringing a Google quantum computer to MIT’s campus",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-09T11:30:00.000Z",
+      "collectedAt": "2026-12-09T16:28:50.126Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-d425ca3e285b0f97",
+      "headline": "How people searched in new ways in 2026",
+      "url": "https://blog.google/products-and-platforms/products/search/search-ai-transformation-2026/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-09T08:01:00.000Z",
+      "collectedAt": "2026-12-09T16:28:50.126Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-f36b4e696c544fa6",
+      "headline": "Year in Search 2026: Explore this year’s top trending searches.",
+      "url": "https://blog.google/products-and-platforms/products/search/year-in-search-2026/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-09T08:01:00.000Z",
+      "collectedAt": "2026-12-09T16:28:50.126Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-1d7596c150670d26",
+      "headline": "We’re welcoming new neighbors to London’s Platform 37 offices.",
+      "url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/were-welcoming-new-neighbors-to-londons-platform-37-offices/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "collectedAt": "2026-12-09T16:28:50.126Z",
+      "type": "standard"
+    },
     {
       "id": "huawei-newsroom-937af122714116cf",
       "headline": "Advancing the Agentic World: Huawei Showcases Latest Innovations at GITEX GLOBAL 2026",

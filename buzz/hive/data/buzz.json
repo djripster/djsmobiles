@@ -1,7 +1,73 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T02:32:41.154Z",
+  "updatedAt": "2026-12-09T16:29:10.946Z",
   "items": [
+    {
+      "id": "google-news-68198ff7b36f8691",
+      "headline": "Google: We’re co-designing an AI research assistant for policymakers.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-09T17:00:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-3e0755fc39deac5b",
+      "headline": "Google: Bringing the Gemini agent to businesses everywhere",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-09T14:30:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-db9f3e34b6a28288",
+      "headline": "Bringing a Google quantum computer to MIT’s campus",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-09T11:30:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-d425ca3e285b0f97",
+      "headline": "Google: How people searched in new ways in 2026",
+      "url": "https://blog.google/products-and-platforms/products/search/search-ai-transformation-2026/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-09T08:01:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-f36b4e696c544fa6",
+      "headline": "Google: Year in Search 2026: Explore this year’s top trending searches.",
+      "url": "https://blog.google/products-and-platforms/products/search/year-in-search-2026/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-09T08:01:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-1d7596c150670d26",
+      "headline": "Google: We’re welcoming new neighbors to London’s Platform 37 offices.",
+      "url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/were-welcoming-new-neighbors-to-londons-platform-37-offices/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "type": "standard"
+    },
     {
       "id": "huawei-newsroom-937af122714116cf",
       "headline": "Advancing the Agentic World: Huawei Showcases Latest Innovations at GITEX GLOBAL 2026",
@@ -99,50 +165,6 @@
         "google"
       ],
       "publishedAt": "2026-12-08T17:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-e247d10d144848f4",
-      "headline": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-07T18:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-3a026163ed8f9d0d",
-      "headline": "Google: Fitbit Edge adds smarter workout controls, automatic bedtime mode, and more.",
-      "url": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-edge-december-2026-update/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-07T18:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-7c77d1e6424f6ad8",
-      "headline": "Google: Pomelli can now turn your photos and video clips into short promo videos.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-07T18:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-2894021de6112595",
-      "headline": "Relive your favorite 2026 moments with Google Photos Recap",
-      "url": "https://blog.google/products-and-platforms/products/photos/google-photos-recap-2026/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-07T14:00:00.000Z",
       "type": "standard"
     }
   ]
