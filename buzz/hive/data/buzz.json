@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T00:02:12.046Z",
+  "updatedAt": "2026-12-11T14:57:35.739Z",
   "items": [
+    {
+      "id": "google-news-0c041e829714f0ad",
+      "headline": "Google: Dispatch, REPLACED, OKU, and more indie games launch on Googlebooks and more devices.",
+      "url": "https://blog.google/products-and-platforms/platforms/google-play/googlebook-indie-games/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-11T03:00:00.000Z",
+      "type": "standard"
+    },
     {
       "id": "google-news-7a66fed6405e2037",
       "headline": "Google: Fitbit Air adds 12 new workouts, swim heart rate tracking, and more",
@@ -154,17 +165,6 @@
         "google"
       ],
       "publishedAt": "2026-12-10T12:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-6a237e47fa41bdd1",
-      "headline": "Google: These organizations are applying AI to climate and nature solutions",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-10T02:00:00.000Z",
       "type": "standard"
     }
   ]

@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T00:02:11.985Z",
+  "updatedAt": "2026-12-11T14:57:35.649Z",
   "stories": [
+    {
+      "id": "google-news-0c041e829714f0ad",
+      "headline": "Dispatch, REPLACED, OKU, and more indie games launch on Googlebooks and more devices.",
+      "url": "https://blog.google/products-and-platforms/platforms/google-play/googlebook-indie-games/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-11T03:00:00.000Z",
+      "collectedAt": "2026-12-11T14:57:15.168Z",
+      "type": "standard"
+    },
     {
       "id": "google-news-7a66fed6405e2037",
       "headline": "Fitbit Air adds 12 new workouts, swim heart rate tracking, and more",
