@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T07:39:25.286Z",
+  "updatedAt": "2026-12-12T23:59:45.724Z",
   "stories": [
     {
       "id": "google-news-4a7981af39193fa8",
@@ -27,6 +27,18 @@
       "type": "standard"
     },
     {
+      "id": "samsung-global-newsroom-7d2b2ff7acd93e4c",
+      "headline": "Samsung Expands Smart Home Savings to 42 US States",
+      "url": "https://news.samsung.com/global/samsung-expands-smart-home-savings-to-42-us-states",
+      "sourceId": "samsung-global-newsroom",
+      "brandIds": [
+        "samsung"
+      ],
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "collectedAt": "2026-12-12T23:59:45.416Z",
+      "type": "standard"
+    },
+    {
       "id": "google-news-0c041e829714f0ad",
       "headline": "Dispatch, REPLACED, OKU, and more indie games launch on Googlebooks and more devices.",
       "url": "https://blog.google/products-and-platforms/platforms/google-play/googlebook-indie-games/",
@@ -48,6 +60,18 @@
       ],
       "publishedAt": "2026-12-10T23:00:00.000Z",
       "collectedAt": "2026-12-11T00:01:51.850Z",
+      "type": "standard"
+    },
+    {
+      "id": "samsung-global-newsroom-a1b78f08a8d999b1",
+      "headline": "Verizon and Samsung Launch Sites With Next-Generation vRAN",
+      "url": "https://news.samsung.com/global/verizon-and-samsung-launch-sites-with-next-generation-vran",
+      "sourceId": "samsung-global-newsroom",
+      "brandIds": [
+        "samsung"
+      ],
+      "publishedAt": "2026-12-10T23:00:00.000Z",
+      "collectedAt": "2026-12-12T23:59:45.416Z",
       "type": "standard"
     },
     {
@@ -324,6 +348,30 @@
       ],
       "publishedAt": "2026-12-09T11:30:00.000Z",
       "collectedAt": "2026-12-09T16:28:50.126Z",
+      "type": "standard"
+    },
+    {
+      "id": "samsung-global-newsroom-a8f5d302ca6c62ae",
+      "headline": "Samsung Advances AI RAN in Korea on the Road to 6G",
+      "url": "https://news.samsung.com/global/samsung-advances-ai-ran-in-korea-on-the-road-to-6g",
+      "sourceId": "samsung-global-newsroom",
+      "brandIds": [
+        "samsung"
+      ],
+      "publishedAt": "2026-12-09T10:00:00.000Z",
+      "collectedAt": "2026-12-12T23:59:45.416Z",
+      "type": "standard"
+    },
+    {
+      "id": "samsung-global-newsroom-f081e1d7cfd51a8b",
+      "headline": "Samsung Electronics To Acquire Modexus Solutions, Expanding AI Data Center Cooling Solutions for Future Growth",
+      "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
+      "sourceId": "samsung-global-newsroom",
+      "brandIds": [
+        "samsung"
+      ],
+      "publishedAt": "2026-12-09T08:10:00.000Z",
+      "collectedAt": "2026-12-12T23:59:45.416Z",
       "type": "standard"
     },
     {

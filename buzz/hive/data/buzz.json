@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T07:39:25.334Z",
+  "updatedAt": "2026-12-12T23:59:45.770Z",
   "items": [
     {
       "id": "google-news-4a7981af39193fa8",
@@ -25,6 +25,17 @@
       "type": "standard"
     },
     {
+      "id": "samsung-global-newsroom-7d2b2ff7acd93e4c",
+      "headline": "Samsung Expands Smart Home Savings to 42 US States",
+      "url": "https://news.samsung.com/global/samsung-expands-smart-home-savings-to-42-us-states",
+      "sourceId": "samsung-global-newsroom",
+      "brandIds": [
+        "samsung"
+      ],
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "type": "standard"
+    },
+    {
       "id": "google-news-0c041e829714f0ad",
       "headline": "Google: Dispatch, REPLACED, OKU, and more indie games launch on Googlebooks and more devices.",
       "url": "https://blog.google/products-and-platforms/platforms/google-play/googlebook-indie-games/",
@@ -42,6 +53,17 @@
       "sourceId": "google-news",
       "brandIds": [
         "google"
+      ],
+      "publishedAt": "2026-12-10T23:00:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "samsung-global-newsroom-a1b78f08a8d999b1",
+      "headline": "Verizon and Samsung Launch Sites With Next-Generation vRAN",
+      "url": "https://news.samsung.com/global/verizon-and-samsung-launch-sites-with-next-generation-vran",
+      "sourceId": "samsung-global-newsroom",
+      "brandIds": [
+        "samsung"
       ],
       "publishedAt": "2026-12-10T23:00:00.000Z",
       "type": "standard"
@@ -143,28 +165,6 @@
         "google"
       ],
       "publishedAt": "2026-12-10T17:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-2ffb2d4390ec3e1f",
-      "headline": "Google: Our work with the Farm Bureau to support U.S. farmers",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-10T16:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-5200de1d592dc201",
-      "headline": "Google: Our latest fraud and scams advisory",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-10T16:00:00.000Z",
       "type": "standard"
     }
   ]
