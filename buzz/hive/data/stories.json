@@ -1,7 +1,31 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T14:57:35.649Z",
+  "updatedAt": "2026-12-12T07:39:25.286Z",
   "stories": [
+    {
+      "id": "google-news-4a7981af39193fa8",
+      "headline": "14 of the top Nano Banana trends of 2026",
+      "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-11T17:00:00.000Z",
+      "collectedAt": "2026-12-12T07:39:05.056Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-7b6035ac2101c174",
+      "headline": "10 years of showing our work in health and AI",
+      "url": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-11T17:00:00.000Z",
+      "collectedAt": "2026-12-12T07:39:05.056Z",
+      "type": "standard"
+    },
     {
       "id": "google-news-0c041e829714f0ad",
       "headline": "Dispatch, REPLACED, OKU, and more indie games launch on Googlebooks and more devices.",

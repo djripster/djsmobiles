@@ -1,7 +1,29 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T14:57:35.739Z",
+  "updatedAt": "2026-12-12T07:39:25.334Z",
   "items": [
+    {
+      "id": "google-news-4a7981af39193fa8",
+      "headline": "Google: 14 of the top Nano Banana trends of 2026",
+      "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-11T17:00:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-7b6035ac2101c174",
+      "headline": "Google: 10 years of showing our work in health and AI",
+      "url": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-11T17:00:00.000Z",
+      "type": "standard"
+    },
     {
       "id": "google-news-0c041e829714f0ad",
       "headline": "Google: Dispatch, REPLACED, OKU, and more indie games launch on Googlebooks and more devices.",
@@ -143,28 +165,6 @@
         "google"
       ],
       "publishedAt": "2026-12-10T16:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-434949cb8125c2fe",
-      "headline": "Google: Intelligent eyewear is here: 10 ways to get the most out of your frames",
-      "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-10T14:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-605b8be5389d053f",
-      "headline": "Google: How we’re supporting a quantum-ready workforce in Illinois.",
-      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/quantum-ready-workforce-illinois/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-10T12:00:00.000Z",
       "type": "standard"
     }
   ]
