@@ -1,7 +1,43 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T04:59:49.128Z",
+  "updatedAt": "2026-12-14T22:26:36.870Z",
   "stories": [
+    {
+      "id": "google-news-5326e922b692b09c",
+      "headline": "Meet the new Gemini agent, built to stay steps ahead",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "collectedAt": "2026-12-14T22:26:15.450Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-f8f889064aa8048c",
+      "headline": "The biggest upgrade to Gemini Live yet",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "collectedAt": "2026-12-14T22:26:15.451Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-4dd9c8cf96f45883",
+      "headline": "How the UK searched for love IRL in 2026",
+      "url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/year-in-search-2026-uk-irl-dating-trends/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "collectedAt": "2026-12-14T22:26:15.451Z",
+      "type": "standard"
+    },
     {
       "id": "samsung-global-newsroom-ccffe04d4c2e31a2",
       "headline": "[Interview] Making TV Viewing More Inclusive for Everyone: How Sensory-Friendly Mode Is Transforming the Viewing Experience",
