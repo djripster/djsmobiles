@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T13:18:03.955Z",
+  "updatedAt": "2026-12-14T04:59:49.178Z",
   "items": [
+    {
+      "id": "samsung-global-newsroom-ccffe04d4c2e31a2",
+      "headline": "Samsung: [Interview] Making TV Viewing More Inclusive for Everyone: How Sensory-Friendly Mode Is Transforming the Viewing Experience",
+      "url": "https://news.samsung.com/global/interview-making-tv-viewing-more-inclusive-for-everyone-how-sensory-friendly-mode-is-transforming-the-viewing-experience",
+      "sourceId": "samsung-global-newsroom",
+      "brandIds": [
+        "samsung"
+      ],
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "type": "standard"
+    },
     {
       "id": "google-news-4a7981af39193fa8",
       "headline": "Google: 14 of the top Nano Banana trends of 2026",
@@ -33,138 +44,6 @@
         "samsung"
       ],
       "publishedAt": "2026-12-11T08:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-0c041e829714f0ad",
-      "headline": "Google: Dispatch, REPLACED, OKU, and more indie games launch on Googlebooks and more devices.",
-      "url": "https://blog.google/products-and-platforms/platforms/google-play/googlebook-indie-games/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-11T03:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-7a66fed6405e2037",
-      "headline": "Google: Fitbit Air adds 12 new workouts, swim heart rate tracking, and more",
-      "url": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-air-december-updates/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-10T23:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "samsung-global-newsroom-a1b78f08a8d999b1",
-      "headline": "Verizon and Samsung Launch Sites With Next-Generation vRAN",
-      "url": "https://news.samsung.com/global/verizon-and-samsung-launch-sites-with-next-generation-vran",
-      "sourceId": "samsung-global-newsroom",
-      "brandIds": [
-        "samsung"
-      ],
-      "publishedAt": "2026-12-10T23:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-4d5c747c08844f01",
-      "headline": "Google: Get more done in Chrome with 3 updates to skills",
-      "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-10T18:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-cb97825bf01ead38",
-      "headline": "Google: Accurate, robust transcription for real-world audio",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-10T17:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-da98d010a0f8efcc",
-      "headline": "Google: Search Live adds new visual responses for your voice conversations.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-10T17:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-7ece8811cec0e5df",
-      "headline": "Google: New updates to SynthID Detector",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-10T17:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-fb9e95f2c6a9231e",
-      "headline": "UCP checkout expands across Google and more platforms",
-      "url": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-10T17:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-ebabe5b2d0a706bd",
-      "headline": "Google: Hand off more to-dos with new connected apps in Gemini.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-10T17:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-b2c90614b5e44038",
-      "headline": "Google: Playground is expanding to more countries and languages around the world.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-10T17:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-4ade107c4fc2c32d",
-      "headline": "Google: The American Medical Association brings our AI training to healthcare professionals.",
-      "url": "https://blog.google/company-news/outreach-and-initiatives/grow-with-google/american-medical-association-ai-certificate/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-10T17:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-4be56320e7d71873",
-      "headline": "Google: Spark new demand in 2027 with December’s Demand Gen Drop.",
-      "url": "https://blog.google/products/ads-commerce/demand-gen-drop-december-2026/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-10T17:00:00.000Z",
       "type": "standard"
     }
   ]

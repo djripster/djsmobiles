@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T13:18:03.917Z",
+  "updatedAt": "2026-12-14T04:59:49.128Z",
   "stories": [
+    {
+      "id": "samsung-global-newsroom-ccffe04d4c2e31a2",
+      "headline": "[Interview] Making TV Viewing More Inclusive for Everyone: How Sensory-Friendly Mode Is Transforming the Viewing Experience",
+      "url": "https://news.samsung.com/global/interview-making-tv-viewing-more-inclusive-for-everyone-how-sensory-friendly-mode-is-transforming-the-viewing-experience",
+      "sourceId": "samsung-global-newsroom",
+      "brandIds": [
+        "samsung"
+      ],
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "collectedAt": "2026-12-14T04:59:48.453Z",
+      "type": "standard"
+    },
     {
       "id": "google-news-4a7981af39193fa8",
       "headline": "14 of the top Nano Banana trends of 2026",
