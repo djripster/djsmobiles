@@ -1,7 +1,40 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T22:26:36.930Z",
+  "updatedAt": "2026-12-15T16:44:36.895Z",
   "items": [
+    {
+      "id": "google-news-3681d10be0013ba1",
+      "headline": "Google: How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-15T15:00:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-c5aed2515ead2fc7",
+      "headline": "Google: 3 things we learned from 60 million AI interactions",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-15T14:00:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-e9a5713e0104f9e5",
+      "headline": "Google: We’re supporting Georgia’s working forests and building with local timber.",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/georgia-forestry-foundation-mass-timber/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-15T14:00:00.000Z",
+      "type": "standard"
+    },
     {
       "id": "google-news-5326e922b692b09c",
       "headline": "Google: Meet the new Gemini agent, built to stay steps ahead",
