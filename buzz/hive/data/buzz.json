@@ -1,7 +1,84 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T16:44:36.895Z",
+  "updatedAt": "2026-12-16T08:01:09.348Z",
   "items": [
+    {
+      "id": "google-news-9c626afa46de0734",
+      "headline": "Google: Gemini Decision 2: A frontier decision model",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-15T21:00:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-472a13cd5b8ace52",
+      "headline": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-b56d6877563cbbc3",
+      "headline": "Google: Lyria 4: Evolving music generation into co-production",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-6aa745407325e8c6",
+      "headline": "Introducing Lyria 4 in Google Flow Music",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-0ae6a8cc18752d30",
+      "headline": "Google: Announcing the first research projects selected for REPLIQA",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/first-research-projects-selected-repliqa/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-d479c9a88cf52121",
+      "headline": "Google: How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-15T17:30:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-f8e83d85f199da0f",
+      "headline": "Google: Helping AI understand people in their own languages and cultures",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/cultureseeds/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-15T17:00:00.000Z",
+      "type": "standard"
+    },
     {
       "id": "google-news-3681d10be0013ba1",
       "headline": "Google: How scientists really use AI, according to new data",
