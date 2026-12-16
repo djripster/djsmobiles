@@ -1,7 +1,62 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T08:01:09.348Z",
+  "updatedAt": "2026-12-16T18:54:10.433Z",
   "items": [
+    {
+      "id": "google-news-3f047fbfba8735ce",
+      "headline": "Balance lead volume and lead quality in your Google Ads campaigns.",
+      "url": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-16T20:00:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-42bffd18f024d576",
+      "headline": "Generate more AI videos in Google Vids through January 31",
+      "url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-16T17:00:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-01e966d6e6c0d33a",
+      "headline": "Google: Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-16T17:00:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-ca276324674d4982",
+      "headline": "Google: Providing schools and parents controls for AI products",
+      "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-16T16:16:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-ebba7d7b1d91adf3",
+      "headline": "Google: Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "type": "standard"
+    },
     {
       "id": "google-news-9c626afa46de0734",
       "headline": "Google: Gemini Decision 2: A frontier decision model",
@@ -110,50 +165,6 @@
         "google"
       ],
       "publishedAt": "2026-12-15T14:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-5326e922b692b09c",
-      "headline": "Google: Meet the new Gemini agent, built to stay steps ahead",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-14T17:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-f8f889064aa8048c",
-      "headline": "Google: The biggest upgrade to Gemini Live yet",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-14T17:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-4dd9c8cf96f45883",
-      "headline": "Google: How the UK searched for love IRL in 2026",
-      "url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/year-in-search-2026-uk-irl-dating-trends/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-14T17:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "samsung-global-newsroom-ccffe04d4c2e31a2",
-      "headline": "Samsung: [Interview] Making TV Viewing More Inclusive for Everyone: How Sensory-Friendly Mode Is Transforming the Viewing Experience",
-      "url": "https://news.samsung.com/global/interview-making-tv-viewing-more-inclusive-for-everyone-how-sensory-friendly-mode-is-transforming-the-viewing-experience",
-      "sourceId": "samsung-global-newsroom",
-      "brandIds": [
-        "samsung"
-      ],
-      "publishedAt": "2026-12-14T08:00:00.000Z",
       "type": "standard"
     }
   ]
