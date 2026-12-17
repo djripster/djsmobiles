@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T19:42:33.225Z",
+  "updatedAt": "2026-12-17T23:36:00.406Z",
   "stories": [
     {
       "id": "samsung-global-newsroom-9297c73201471415",
@@ -84,6 +84,18 @@
       ],
       "publishedAt": "2026-12-17T17:00:00.000Z",
       "collectedAt": "2026-12-17T19:42:32.124Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-1c87461fab3fd830",
+      "headline": "Here’s how we help cities time traffic lights to cut emissions.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "collectedAt": "2026-12-17T23:35:40.119Z",
       "type": "standard"
     },
     {

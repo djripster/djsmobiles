@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T19:42:33.273Z",
+  "updatedAt": "2026-12-17T23:36:00.442Z",
   "items": [
     {
       "id": "samsung-global-newsroom-9297c73201471415",
@@ -72,6 +72,17 @@
       "id": "google-news-e5453592470cc1df",
       "headline": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
       "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-1c87461fab3fd830",
+      "headline": "Google: Here’s how we help cities time traffic lights to cut emissions.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video/",
       "sourceId": "google-news",
       "brandIds": [
         "google"
@@ -154,17 +165,6 @@
         "google"
       ],
       "publishedAt": "2026-12-16T17:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-ca276324674d4982",
-      "headline": "Google: Providing schools and parents controls for AI products",
-      "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-16T16:16:00.000Z",
       "type": "standard"
     }
   ]
