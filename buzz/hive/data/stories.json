@@ -1,7 +1,115 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T14:21:20.583Z",
+  "updatedAt": "2026-12-17T19:42:33.225Z",
   "stories": [
+    {
+      "id": "samsung-global-newsroom-9297c73201471415",
+      "headline": "New Study Finds Samsung Galaxy Watch Helped Detect Signs of Moderate-to-Severe Sleep Apnea",
+      "url": "https://news.samsung.com/global/new-study-finds-samsung-galaxy-watch-helped-detect-signs-of-moderate-to-severe-sleep-apnea",
+      "sourceId": "samsung-global-newsroom",
+      "brandIds": [
+        "samsung"
+      ],
+      "publishedAt": "2026-12-17T21:00:00.000Z",
+      "collectedAt": "2026-12-17T19:42:32.805Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-bbeffd786efe155f",
+      "headline": "Google.org supports pediatric literacy in Georgia.",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/wellstar-small-talk-georgia-literacy/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "collectedAt": "2026-12-17T19:42:32.123Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-7ac795cbc19badef",
+      "headline": "Inside our project to curb stop-and-go traffic",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "collectedAt": "2026-12-17T19:42:32.123Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-928a1ed3c9815343",
+      "headline": "Google Play introduced more ways to reach, build, and grow in 2026.",
+      "url": "https://blog.google/products-and-platforms/platforms/google-play/2026-wrapped/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "collectedAt": "2026-12-17T19:42:32.123Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-573b9c4505cf02a0",
+      "headline": "A new fund to help scientists validate AI-generated ideas",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "collectedAt": "2026-12-17T19:42:32.124Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-c55ac896ce09b958",
+      "headline": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "collectedAt": "2026-12-17T19:42:32.124Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-e5453592470cc1df",
+      "headline": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "collectedAt": "2026-12-17T19:42:32.124Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-5780ebee5f59eacf",
+      "headline": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-17T14:00:00.000Z",
+      "collectedAt": "2026-12-17T19:42:32.124Z",
+      "type": "standard"
+    },
+    {
+      "id": "samsung-global-newsroom-972be3569a36ab36",
+      "headline": "Samsung To Showcase New Kitchen Lineup Aimed at Easing Everyday Tasks at CES 2027",
+      "url": "https://news.samsung.com/global/samsung-to-showcase-new-kitchen-lineup-aimed-at-easing-everyday-tasks-at-ces-2027",
+      "sourceId": "samsung-global-newsroom",
+      "brandIds": [
+        "samsung"
+      ],
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "collectedAt": "2026-12-17T19:42:32.805Z",
+      "type": "standard"
+    },
     {
       "id": "google-news-3f047fbfba8735ce",
       "headline": "Balance lead volume and lead quality in your Google Ads campaigns.",
@@ -99,6 +207,42 @@
       "type": "standard"
     },
     {
+      "id": "samsung-global-newsroom-b72a55d102e26249",
+      "headline": "Samsung and KDDI Deepen Strategic Partnership To Advance AI-Driven Network Evolution",
+      "url": "https://news.samsung.com/global/samsung-and-kddi-deepen-strategic-partnership-to-advance-ai-driven-network-evolution",
+      "sourceId": "samsung-global-newsroom",
+      "brandIds": [
+        "samsung"
+      ],
+      "publishedAt": "2026-12-16T14:00:00.000Z",
+      "collectedAt": "2026-12-17T19:42:32.805Z",
+      "type": "standard"
+    },
+    {
+      "id": "samsung-global-newsroom-7d61ce7fe89b526c",
+      "headline": "Samsung Researchers Named IEEE Fellows for Contributions to Multimedia and Imaging Technologies",
+      "url": "https://news.samsung.com/global/samsung-researchers-named-ieee-fellows-for-contributions-to-multimedia-and-imaging-technologies",
+      "sourceId": "samsung-global-newsroom",
+      "brandIds": [
+        "samsung"
+      ],
+      "publishedAt": "2026-12-16T08:00:00.000Z",
+      "collectedAt": "2026-12-17T19:42:32.805Z",
+      "type": "standard"
+    },
+    {
+      "id": "samsung-global-newsroom-aa26414fe258778c",
+      "headline": "Samsung and Meritage Homes Partner To Bring Samsung Appliances to New Homes in Select US Markets",
+      "url": "https://news.samsung.com/global/samsung-and-meritage-homes-partner-to-bring-samsung-appliances-to-new-homes-in-select-us-markets",
+      "sourceId": "samsung-global-newsroom",
+      "brandIds": [
+        "samsung"
+      ],
+      "publishedAt": "2026-12-16T08:00:00.000Z",
+      "collectedAt": "2026-12-17T19:42:32.805Z",
+      "type": "standard"
+    },
+    {
       "id": "google-news-9c626afa46de0734",
       "headline": "Gemini Decision 2: A frontier decision model",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
@@ -108,6 +252,18 @@
       ],
       "publishedAt": "2026-12-15T21:00:00.000Z",
       "collectedAt": "2026-12-16T08:00:48.911Z",
+      "type": "standard"
+    },
+    {
+      "id": "samsung-global-newsroom-46c32ea1ca4be678",
+      "headline": "Beyond the Global Goals App: Young Leaders Turn Galaxy Users’ Support Into Real-World Change",
+      "url": "https://news.samsung.com/global/beyond-the-global-goals-app-young-leaders-turn-galaxy-users-support-into-real-world-change",
+      "sourceId": "samsung-global-newsroom",
+      "brandIds": [
+        "samsung"
+      ],
+      "publishedAt": "2026-12-15T21:00:00.000Z",
+      "collectedAt": "2026-12-17T19:42:32.805Z",
       "type": "standard"
     },
     {
@@ -183,6 +339,18 @@
       "type": "standard"
     },
     {
+      "id": "samsung-global-newsroom-1c03895f564efef4",
+      "headline": "[CES Innovation Awards® 2027 Honoree] UFS 5.0: The Industry’s First Next-Generation Storage Solution Optimized for On-Device AI",
+      "url": "https://news.samsung.com/global/ces-innovation-awards-2027-honoree-ufs-5-0-the-industrys-first-next-generation-storage-solution-optimized-for-on-device-ai",
+      "sourceId": "samsung-global-newsroom",
+      "brandIds": [
+        "samsung"
+      ],
+      "publishedAt": "2026-12-15T15:25:00.000Z",
+      "collectedAt": "2026-12-17T19:42:32.805Z",
+      "type": "standard"
+    },
+    {
       "id": "google-news-3681d10be0013ba1",
       "headline": "How scientists really use AI, according to new data",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
@@ -216,6 +384,18 @@
       ],
       "publishedAt": "2026-12-15T14:00:00.000Z",
       "collectedAt": "2026-12-15T16:44:16.593Z",
+      "type": "standard"
+    },
+    {
+      "id": "samsung-global-newsroom-670ddd4739b2735c",
+      "headline": "Samsung’s Approach to Smart TV Accessibility Earns GAAD Foundation Recognition",
+      "url": "https://news.samsung.com/global/samsungs-approach-to-smart-tv-accessibility-earns-gaad-foundation-recognition",
+      "sourceId": "samsung-global-newsroom",
+      "brandIds": [
+        "samsung"
+      ],
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "collectedAt": "2026-12-17T19:42:32.805Z",
       "type": "standard"
     },
     {
