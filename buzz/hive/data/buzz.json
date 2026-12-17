@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T18:54:10.433Z",
+  "updatedAt": "2026-12-17T00:54:33.468Z",
   "items": [
     {
       "id": "google-news-3f047fbfba8735ce",
@@ -11,6 +11,28 @@
         "google"
       ],
       "publishedAt": "2026-12-16T20:00:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-82c960500bae17b2",
+      "headline": "Google: Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-16T20:00:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-7d0c9a2a72bb7509",
+      "headline": "Google: Here’s how we're helping communities and public health teams with Outbreak Resilience.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-16T18:00:00.000Z",
       "type": "standard"
     },
     {
@@ -55,6 +77,17 @@
         "google"
       ],
       "publishedAt": "2026-12-16T16:00:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-f6ccd34c0e4f46be",
+      "headline": "Drive more ROI in 2027 with December’s Google Marketing Platform Drop",
+      "url": "https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-16T14:00:00.000Z",
       "type": "standard"
     },
     {
@@ -132,39 +165,6 @@
         "google"
       ],
       "publishedAt": "2026-12-15T17:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-3681d10be0013ba1",
-      "headline": "Google: How scientists really use AI, according to new data",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-15T15:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-c5aed2515ead2fc7",
-      "headline": "Google: 3 things we learned from 60 million AI interactions",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-15T14:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-e9a5713e0104f9e5",
-      "headline": "Google: We’re supporting Georgia’s working forests and building with local timber.",
-      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/georgia-forestry-foundation-mass-timber/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-15T14:00:00.000Z",
       "type": "standard"
     }
   ]
