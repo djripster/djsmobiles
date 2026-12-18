@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T17:40:56.522Z",
+  "updatedAt": "2026-12-18T21:54:21.042Z",
   "stories": [
     {
       "id": "google-news-d5f66f509930544b",
@@ -12,6 +12,42 @@
       ],
       "publishedAt": "2026-12-18T16:00:00.000Z",
       "collectedAt": "2026-12-18T17:40:35.436Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-5deaeedc4f145dbf",
+      "headline": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "collectedAt": "2026-12-18T21:54:00.764Z",
+      "type": "standard"
+    },
+    {
+      "id": "huawei-newsroom-78c34345159c2990",
+      "headline": "Huawei Launches the AI Practice LAB (AIPL) Solution, Setting a New Paradigm for \"Education + AI\" Talent Cultivation",
+      "url": "https://www.huawei.com/en/news/2026/9/hc-global-education-summit",
+      "sourceId": "huawei-newsroom",
+      "brandIds": [
+        "huawei"
+      ],
+      "publishedAt": "2026-12-18T14:56:13.987Z",
+      "collectedAt": "2026-09-19T20:36:05.799Z",
+      "type": "standard"
+    },
+    {
+      "id": "huawei-newsroom-13c836025bff5d8e",
+      "headline": "Huawei and Partners Win 2026 Glotel Awards",
+      "url": "https://www.huawei.com/en/news/2026/12/glotel-awards",
+      "sourceId": "huawei-newsroom",
+      "brandIds": [
+        "huawei"
+      ],
+      "publishedAt": "2026-12-18T11:14:34.373Z",
+      "collectedAt": "2026-12-18T21:54:21.040Z",
       "type": "standard"
     },
     {
@@ -5963,18 +5999,6 @@
         "huawei"
       ],
       "publishedAt": "2026-09-19T17:55:59.167Z",
-      "collectedAt": "2026-09-19T20:36:05.799Z",
-      "type": "standard"
-    },
-    {
-      "id": "huawei-newsroom-78c34345159c2990",
-      "headline": "Huawei Launches the AI Practice LAB (AIPL) Solution, Setting a New Paradigm for \"Education + AI\" Talent Cultivation",
-      "url": "https://www.huawei.com/en/news/2026/9/hc-global-education-summit",
-      "sourceId": "huawei-newsroom",
-      "brandIds": [
-        "huawei"
-      ],
-      "publishedAt": "2026-09-19T11:44:59.424Z",
       "collectedAt": "2026-09-19T20:36:05.799Z",
       "type": "standard"
     },
