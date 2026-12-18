@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T11:16:23.832Z",
+  "updatedAt": "2026-12-18T17:40:56.625Z",
   "items": [
+    {
+      "id": "google-news-d5f66f509930544b",
+      "headline": "Google: Introducing Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "type": "standard"
+    },
     {
       "id": "samsung-global-newsroom-9297c73201471415",
       "headline": "New Study Finds Samsung Galaxy Watch Helped Detect Signs of Moderate-to-Severe Sleep Apnea",
@@ -149,17 +160,6 @@
       "id": "google-news-42bffd18f024d576",
       "headline": "Generate more AI videos in Google Vids through January 31",
       "url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-16T17:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-01e966d6e6c0d33a",
-      "headline": "Google: Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
       "sourceId": "google-news",
       "brandIds": [
         "google"

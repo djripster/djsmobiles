@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T11:16:23.788Z",
+  "updatedAt": "2026-12-18T17:40:56.522Z",
   "stories": [
+    {
+      "id": "google-news-d5f66f509930544b",
+      "headline": "Introducing Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "collectedAt": "2026-12-18T17:40:35.436Z",
+      "type": "standard"
+    },
     {
       "id": "samsung-global-newsroom-9297c73201471415",
       "headline": "New Study Finds Samsung Galaxy Watch Helped Detect Signs of Moderate-to-Severe Sleep Apnea",
