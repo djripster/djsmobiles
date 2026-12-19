@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T21:54:21.042Z",
+  "updatedAt": "2026-12-19T01:14:17.083Z",
   "stories": [
     {
       "id": "google-news-d5f66f509930544b",
@@ -48,6 +48,30 @@
       ],
       "publishedAt": "2026-12-18T11:14:34.373Z",
       "collectedAt": "2026-12-18T21:54:21.040Z",
+      "type": "standard"
+    },
+    {
+      "id": "samsung-global-newsroom-dde47eee8f001799",
+      "headline": "Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
+      "url": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming",
+      "sourceId": "samsung-global-newsroom",
+      "brandIds": [
+        "samsung"
+      ],
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "collectedAt": "2026-12-19T01:14:16.618Z",
+      "type": "standard"
+    },
+    {
+      "id": "samsung-global-newsroom-7a1a90fad8eba03f",
+      "headline": "Samsung and NVIDIA Collaborate To Bring HDR10+ GAMING to NVIDIA GeForce NOW",
+      "url": "https://news.samsung.com/global/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now",
+      "sourceId": "samsung-global-newsroom",
+      "brandIds": [
+        "samsung"
+      ],
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "collectedAt": "2026-12-19T01:14:16.618Z",
       "type": "standard"
     },
     {

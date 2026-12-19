@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T21:54:21.081Z",
+  "updatedAt": "2026-12-19T01:14:17.140Z",
   "items": [
     {
       "id": "google-news-d5f66f509930544b",
@@ -44,6 +44,28 @@
         "huawei"
       ],
       "publishedAt": "2026-12-18T11:14:34.373Z",
+      "type": "standard"
+    },
+    {
+      "id": "samsung-global-newsroom-dde47eee8f001799",
+      "headline": "Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
+      "url": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming",
+      "sourceId": "samsung-global-newsroom",
+      "brandIds": [
+        "samsung"
+      ],
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "samsung-global-newsroom-7a1a90fad8eba03f",
+      "headline": "Samsung and NVIDIA Collaborate To Bring HDR10+ GAMING to NVIDIA GeForce NOW",
+      "url": "https://news.samsung.com/global/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now",
+      "sourceId": "samsung-global-newsroom",
+      "brandIds": [
+        "samsung"
+      ],
+      "publishedAt": "2026-12-18T08:00:00.000Z",
       "type": "standard"
     },
     {
@@ -143,28 +165,6 @@
         "google"
       ],
       "publishedAt": "2026-12-17T14:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "samsung-global-newsroom-972be3569a36ab36",
-      "headline": "Samsung To Showcase New Kitchen Lineup Aimed at Easing Everyday Tasks at CES 2027",
-      "url": "https://news.samsung.com/global/samsung-to-showcase-new-kitchen-lineup-aimed-at-easing-everyday-tasks-at-ces-2027",
-      "sourceId": "samsung-global-newsroom",
-      "brandIds": [
-        "samsung"
-      ],
-      "publishedAt": "2026-12-17T08:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-3f047fbfba8735ce",
-      "headline": "Balance lead volume and lead quality in your Google Ads campaigns.",
-      "url": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-16T20:00:00.000Z",
       "type": "standard"
     }
   ]
