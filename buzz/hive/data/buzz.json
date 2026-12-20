@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T14:27:06.358Z",
+  "updatedAt": "2026-12-20T19:17:15.672Z",
   "items": [
     {
       "id": "google-news-d5f66f509930544b",
@@ -77,83 +77,6 @@
         "samsung"
       ],
       "publishedAt": "2026-12-17T21:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-bbeffd786efe155f",
-      "headline": "Google.org supports pediatric literacy in Georgia.",
-      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/wellstar-small-talk-georgia-literacy/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-7ac795cbc19badef",
-      "headline": "Google: Inside our project to curb stop-and-go traffic",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-928a1ed3c9815343",
-      "headline": "Google Play introduced more ways to reach, build, and grow in 2026.",
-      "url": "https://blog.google/products-and-platforms/platforms/google-play/2026-wrapped/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-573b9c4505cf02a0",
-      "headline": "Google: A new fund to help scientists validate AI-generated ideas",
-      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-c55ac896ce09b958",
-      "headline": "Google: Introducing EmbeddingGemma for Biomedicine",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-e5453592470cc1df",
-      "headline": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-1c87461fab3fd830",
-      "headline": "Google: Here’s how we help cities time traffic lights to cut emissions.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-17T17:00:00.000Z",
       "type": "standard"
     }
   ]
