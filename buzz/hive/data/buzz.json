@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T19:17:15.672Z",
+  "updatedAt": "2026-12-20T23:28:39.168Z",
   "items": [
     {
       "id": "google-news-d5f66f509930544b",
@@ -66,17 +66,6 @@
         "samsung"
       ],
       "publishedAt": "2026-12-18T08:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "samsung-global-newsroom-9297c73201471415",
-      "headline": "New Study Finds Samsung Galaxy Watch Helped Detect Signs of Moderate-to-Severe Sleep Apnea",
-      "url": "https://news.samsung.com/global/new-study-finds-samsung-galaxy-watch-helped-detect-signs-of-moderate-to-severe-sleep-apnea",
-      "sourceId": "samsung-global-newsroom",
-      "brandIds": [
-        "samsung"
-      ],
-      "publishedAt": "2026-12-17T21:00:00.000Z",
       "type": "standard"
     }
   ]
