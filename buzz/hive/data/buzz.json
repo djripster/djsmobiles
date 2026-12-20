@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T08:00:03.625Z",
+  "updatedAt": "2026-12-20T14:27:06.358Z",
   "items": [
     {
       "id": "google-news-d5f66f509930544b",
@@ -154,17 +154,6 @@
         "google"
       ],
       "publishedAt": "2026-12-17T17:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-5780ebee5f59eacf",
-      "headline": "Google: What artists taught us about creative tools in 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-17T14:00:00.000Z",
       "type": "standard"
     }
   ]
