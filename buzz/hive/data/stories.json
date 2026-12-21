@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T05:27:20.080Z",
+  "updatedAt": "2026-12-21T14:59:47.426Z",
   "stories": [
+    {
+      "id": "samsung-global-newsroom-6fe695ddab9989b8",
+      "headline": "Samsung Unveils ‘The First Look 2027’ Teaser",
+      "url": "https://news.samsung.com/global/samsung-unveils-the-first-look-2027-teaser",
+      "sourceId": "samsung-global-newsroom",
+      "brandIds": [
+        "samsung"
+      ],
+      "publishedAt": "2026-12-21T08:00:00.000Z",
+      "collectedAt": "2026-12-21T14:59:45.595Z",
+      "type": "standard"
+    },
     {
       "id": "google-news-d5f66f509930544b",
       "headline": "Introducing Gemini Helium",

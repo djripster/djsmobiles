@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T05:27:20.123Z",
+  "updatedAt": "2026-12-21T14:59:47.474Z",
   "items": [
+    {
+      "id": "samsung-global-newsroom-6fe695ddab9989b8",
+      "headline": "Samsung Unveils ‘The First Look 2027’ Teaser",
+      "url": "https://news.samsung.com/global/samsung-unveils-the-first-look-2027-teaser",
+      "sourceId": "samsung-global-newsroom",
+      "brandIds": [
+        "samsung"
+      ],
+      "publishedAt": "2026-12-21T08:00:00.000Z",
+      "type": "standard"
+    },
     {
       "id": "google-news-d5f66f509930544b",
       "headline": "Google: Introducing Gemini Helium",
@@ -22,50 +33,6 @@
         "google"
       ],
       "publishedAt": "2026-12-18T16:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "huawei-newsroom-78c34345159c2990",
-      "headline": "Huawei Launches the AI Practice LAB (AIPL) Solution, Setting a New Paradigm for \"Education + AI\" Talent Cultivation",
-      "url": "https://www.huawei.com/en/news/2026/9/hc-global-education-summit",
-      "sourceId": "huawei-newsroom",
-      "brandIds": [
-        "huawei"
-      ],
-      "publishedAt": "2026-12-18T14:56:13.987Z",
-      "type": "standard"
-    },
-    {
-      "id": "huawei-newsroom-13c836025bff5d8e",
-      "headline": "Huawei and Partners Win 2026 Glotel Awards",
-      "url": "https://www.huawei.com/en/news/2026/12/glotel-awards",
-      "sourceId": "huawei-newsroom",
-      "brandIds": [
-        "huawei"
-      ],
-      "publishedAt": "2026-12-18T11:14:34.373Z",
-      "type": "standard"
-    },
-    {
-      "id": "samsung-global-newsroom-dde47eee8f001799",
-      "headline": "Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
-      "url": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming",
-      "sourceId": "samsung-global-newsroom",
-      "brandIds": [
-        "samsung"
-      ],
-      "publishedAt": "2026-12-18T08:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "samsung-global-newsroom-7a1a90fad8eba03f",
-      "headline": "Samsung and NVIDIA Collaborate To Bring HDR10+ GAMING to NVIDIA GeForce NOW",
-      "url": "https://news.samsung.com/global/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now",
-      "sourceId": "samsung-global-newsroom",
-      "brandIds": [
-        "samsung"
-      ],
-      "publishedAt": "2026-12-18T08:00:00.000Z",
       "type": "standard"
     }
   ]
