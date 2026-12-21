@@ -1,7 +1,29 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T14:59:47.474Z",
+  "updatedAt": "2026-12-21T22:34:43.812Z",
   "items": [
+    {
+      "id": "google-news-d622394c5bd09134",
+      "headline": "Spot market shifts faster with Google Trends in Ask Advisor.",
+      "url": "https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-21T17:00:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-71e961dcc15b7cd5",
+      "headline": "Google: 70 of our most helpful tips and prompts of 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "type": "standard"
+    },
     {
       "id": "samsung-global-newsroom-6fe695ddab9989b8",
       "headline": "Samsung Unveils ‘The First Look 2027’ Teaser",
@@ -11,28 +33,6 @@
         "samsung"
       ],
       "publishedAt": "2026-12-21T08:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-d5f66f509930544b",
-      "headline": "Google: Introducing Gemini Helium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-18T16:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-5deaeedc4f145dbf",
-      "headline": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-18T16:00:00.000Z",
       "type": "standard"
     }
   ]
