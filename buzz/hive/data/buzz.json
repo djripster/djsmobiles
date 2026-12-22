@@ -1,7 +1,29 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T19:14:57.575Z",
+  "updatedAt": "2026-12-22T23:50:57.639Z",
   "items": [
+    {
+      "id": "google-news-3dfee51dbd73b060",
+      "headline": "Google: How we got Gemini back to the frontier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-22T19:20:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "huawei-newsroom-f0a2ff88468e6d42",
+      "headline": "Huawei and UNESCO Empowered Over 11,800 Students and Educators Worldwide through the UNESCO Campus programme",
+      "url": "https://www.huawei.com/en/news/2026/12/unesco-campus-programme",
+      "sourceId": "huawei-newsroom",
+      "brandIds": [
+        "huawei"
+      ],
+      "publishedAt": "2026-12-22T17:33:08.316Z",
+      "type": "standard"
+    },
     {
       "id": "google-news-1defb686200bc265",
       "headline": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
@@ -22,6 +44,17 @@
         "google"
       ],
       "publishedAt": "2026-12-22T14:30:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "huawei-newsroom-18f5a3897f0d4815",
+      "headline": "Huawei Named a Leader in the 2026 Gartner® Magic Quadrant™ for CSP 5G-Advanced Network Infrastructure Solutions",
+      "url": "https://www.huawei.com/en/news/2026/12/5ga-gartner-mq",
+      "sourceId": "huawei-newsroom",
+      "brandIds": [
+        "huawei"
+      ],
+      "publishedAt": "2026-12-22T08:30:08.071Z",
       "type": "standard"
     },
     {
