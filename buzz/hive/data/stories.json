@@ -1,7 +1,31 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T11:28:33.606Z",
+  "updatedAt": "2026-12-22T19:14:57.491Z",
   "stories": [
+    {
+      "id": "google-news-1defb686200bc265",
+      "headline": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-22T16:00:00.000Z",
+      "collectedAt": "2026-12-22T19:14:37.216Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-31933db189ff79c6",
+      "headline": "Bringing real-time security oversight to AI agents",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-22T14:30:00.000Z",
+      "collectedAt": "2026-12-22T19:14:37.216Z",
+      "type": "standard"
+    },
     {
       "id": "google-news-d622394c5bd09134",
       "headline": "Spot market shifts faster with Google Trends in Ask Advisor.",
