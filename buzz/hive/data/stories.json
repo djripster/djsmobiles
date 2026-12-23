@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T13:38:17.109Z",
+  "updatedAt": "2026-12-23T19:55:42.115Z",
   "stories": [
+    {
+      "id": "huawei-newsroom-b752e35ff4530d0f",
+      "headline": "Huawei Named a Leader in the Gartner® Magic Quadrant™ for CSP 5G Core Network Infrastructure Solutions",
+      "url": "https://www.huawei.com/en/news/2025/10/5gc-mqleader",
+      "sourceId": "huawei-newsroom",
+      "brandIds": [
+        "huawei"
+      ],
+      "publishedAt": "2026-12-23T15:37:02.961Z",
+      "collectedAt": "2026-12-23T19:55:42.114Z",
+      "type": "standard"
+    },
     {
       "id": "google-news-2c6e2407c6177a6a",
       "headline": "How we’re partnering with Japan’s creative community to build AI responsibly",
