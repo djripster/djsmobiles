@@ -1,7 +1,43 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T13:43:49.012Z",
+  "updatedAt": "2026-12-24T19:56:47.906Z",
   "stories": [
+    {
+      "id": "huawei-newsroom-3bb8b9730ec9db82",
+      "headline": "Huawei, Zain Bahrain Seal Five-Year Strategic Framework to Build Experience-Leading 5G-A Network",
+      "url": "https://www.huawei.com/en/news/2026/12/gulf-zain-cooperation-5year",
+      "sourceId": "huawei-newsroom",
+      "brandIds": [
+        "huawei"
+      ],
+      "publishedAt": "2026-12-24T18:34:30.868Z",
+      "collectedAt": "2026-12-24T19:56:47.904Z",
+      "type": "standard"
+    },
+    {
+      "id": "huawei-newsroom-2165c68b890d5674",
+      "headline": "Zong, in Collaboration with Huawei, Has Deployed Pakistan's First Large-Scale 5G Indoor Network, Setting a Benchmark for the Digital National Gateway",
+      "url": "https://www.huawei.com/en/news/2026/12/lampsite-pakistan-indoor-5g",
+      "sourceId": "huawei-newsroom",
+      "brandIds": [
+        "huawei"
+      ],
+      "publishedAt": "2026-12-24T17:45:58.748Z",
+      "collectedAt": "2026-12-24T19:56:47.904Z",
+      "type": "standard"
+    },
+    {
+      "id": "samsung-global-newsroom-377b18170173f359",
+      "headline": "Samsung TV Plus Brings ‘The Nutcracker’ and ‘NANTA’ to 30 Countries",
+      "url": "https://news.samsung.com/global/samsung-tv-plus-brings-the-nutcracker-and-nanta-to-30-countries",
+      "sourceId": "samsung-global-newsroom",
+      "brandIds": [
+        "samsung"
+      ],
+      "publishedAt": "2026-12-24T08:00:00.000Z",
+      "collectedAt": "2026-12-24T19:56:47.302Z",
+      "type": "standard"
+    },
     {
       "id": "huawei-newsroom-b752e35ff4530d0f",
       "headline": "Huawei Named a Leader in the Gartner® Magic Quadrant™ for CSP 5G Core Network Infrastructure Solutions",
@@ -12,6 +48,18 @@
       ],
       "publishedAt": "2026-12-23T15:37:02.961Z",
       "collectedAt": "2026-12-23T19:55:42.114Z",
+      "type": "standard"
+    },
+    {
+      "id": "samsung-global-newsroom-dcd1d9c0adbea896",
+      "headline": "[Infographic] From Smart TV to AI Screens: Samsung Opens a New Chapter for Television",
+      "url": "https://news.samsung.com/global/infographic-from-smart-tv-to-ai-screens-samsung-opens-a-new-chapter-for-television",
+      "sourceId": "samsung-global-newsroom",
+      "brandIds": [
+        "samsung"
+      ],
+      "publishedAt": "2026-12-23T08:00:00.000Z",
+      "collectedAt": "2026-12-24T19:56:47.302Z",
       "type": "standard"
     },
     {
@@ -51,6 +99,18 @@
       "type": "standard"
     },
     {
+      "id": "samsung-global-newsroom-29af747f20c04b9f",
+      "headline": "Samsung To Unveil New Bespoke AI Appliances Designed To Make Better Use of Space and Time at CES 2027",
+      "url": "https://news.samsung.com/global/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027",
+      "sourceId": "samsung-global-newsroom",
+      "brandIds": [
+        "samsung"
+      ],
+      "publishedAt": "2026-12-22T17:00:00.000Z",
+      "collectedAt": "2026-12-24T19:56:47.302Z",
+      "type": "standard"
+    },
+    {
       "id": "google-news-1defb686200bc265",
       "headline": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
@@ -75,6 +135,30 @@
       "type": "standard"
     },
     {
+      "id": "samsung-global-newsroom-dde23d717a06d1d1",
+      "headline": "[Video] [CES 2027] Samsung To Unveil the Next Chapter of Bespoke AI at The First Look 2027",
+      "url": "https://news.samsung.com/global/video-ces-2027-samsung-to-unveil-the-next-chapter-of-bespoke-ai-at-the-first-look-2027",
+      "sourceId": "samsung-global-newsroom",
+      "brandIds": [
+        "samsung"
+      ],
+      "publishedAt": "2026-12-22T11:00:00.000Z",
+      "collectedAt": "2026-12-24T19:56:47.302Z",
+      "type": "standard"
+    },
+    {
+      "id": "samsung-global-newsroom-a218852ba54300b0",
+      "headline": "[CES Innovation Awards® 2027 Honoree] LPDDR5X SOCAMM2: A Compact AI Server Module Powered by Low-Power Mobile Memory",
+      "url": "https://news.samsung.com/global/ces-innovation-awards-2027-honoree-lpddr5x-socamm2-a-compact-ai-server-module-powered-by-low-power-mobile-memory",
+      "sourceId": "samsung-global-newsroom",
+      "brandIds": [
+        "samsung"
+      ],
+      "publishedAt": "2026-12-22T10:48:29.000Z",
+      "collectedAt": "2026-12-24T19:56:47.302Z",
+      "type": "standard"
+    },
+    {
       "id": "huawei-newsroom-18f5a3897f0d4815",
       "headline": "Huawei Named a Leader in the 2026 Gartner® Magic Quadrant™ for CSP 5G-Advanced Network Infrastructure Solutions",
       "url": "https://www.huawei.com/en/news/2026/12/5ga-gartner-mq",
@@ -84,6 +168,30 @@
       ],
       "publishedAt": "2026-12-22T08:30:08.071Z",
       "collectedAt": "2026-12-22T23:50:57.598Z",
+      "type": "standard"
+    },
+    {
+      "id": "samsung-global-newsroom-432fddb2489ac936",
+      "headline": "[Editorial] Trust: The Foundation of a True AI Companion",
+      "url": "https://news.samsung.com/global/editorial-trust-the-foundation-of-a-true-ai-companion",
+      "sourceId": "samsung-global-newsroom",
+      "brandIds": [
+        "samsung"
+      ],
+      "publishedAt": "2026-12-22T08:00:00.000Z",
+      "collectedAt": "2026-12-24T19:56:47.302Z",
+      "type": "standard"
+    },
+    {
+      "id": "samsung-global-newsroom-25d3354a6e7916bb",
+      "headline": "Samsung Unveils New Soundbar Lineup Ahead of CES 2027, Led by Flagship HW-Q1000J",
+      "url": "https://news.samsung.com/global/samsung-unveils-new-soundbar-lineup-ahead-of-ces-2027-led-by-flagship-hw-q1000j",
+      "sourceId": "samsung-global-newsroom",
+      "brandIds": [
+        "samsung"
+      ],
+      "publishedAt": "2026-12-22T08:00:00.000Z",
+      "collectedAt": "2026-12-24T19:56:47.302Z",
       "type": "standard"
     },
     {
