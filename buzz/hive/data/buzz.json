@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T06:09:56.399Z",
+  "updatedAt": "2026-12-24T13:43:49.053Z",
   "items": [
     {
       "id": "huawei-newsroom-b752e35ff4530d0f",
@@ -99,17 +99,6 @@
         "google"
       ],
       "publishedAt": "2026-12-21T16:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "samsung-global-newsroom-6fe695ddab9989b8",
-      "headline": "Samsung Unveils ‘The First Look 2027’ Teaser",
-      "url": "https://news.samsung.com/global/samsung-unveils-the-first-look-2027-teaser",
-      "sourceId": "samsung-global-newsroom",
-      "brandIds": [
-        "samsung"
-      ],
-      "publishedAt": "2026-12-21T08:00:00.000Z",
       "type": "standard"
     }
   ]
