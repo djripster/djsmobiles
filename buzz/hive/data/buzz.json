@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T05:52:29.724Z",
+  "updatedAt": "2026-12-25T13:37:09.281Z",
   "items": [
     {
       "id": "huawei-newsroom-3bb8b9730ec9db82",
@@ -121,50 +121,6 @@
         "google"
       ],
       "publishedAt": "2026-12-22T14:30:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "samsung-global-newsroom-dde23d717a06d1d1",
-      "headline": "[Video] [CES 2027] Samsung To Unveil the Next Chapter of Bespoke AI at The First Look 2027",
-      "url": "https://news.samsung.com/global/video-ces-2027-samsung-to-unveil-the-next-chapter-of-bespoke-ai-at-the-first-look-2027",
-      "sourceId": "samsung-global-newsroom",
-      "brandIds": [
-        "samsung"
-      ],
-      "publishedAt": "2026-12-22T11:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "samsung-global-newsroom-a218852ba54300b0",
-      "headline": "Samsung: [CES Innovation Awards® 2027 Honoree] LPDDR5X SOCAMM2: A Compact AI Server Module Powered by Low-Power Mobile Memory",
-      "url": "https://news.samsung.com/global/ces-innovation-awards-2027-honoree-lpddr5x-socamm2-a-compact-ai-server-module-powered-by-low-power-mobile-memory",
-      "sourceId": "samsung-global-newsroom",
-      "brandIds": [
-        "samsung"
-      ],
-      "publishedAt": "2026-12-22T10:48:29.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "huawei-newsroom-18f5a3897f0d4815",
-      "headline": "Huawei Named a Leader in the 2026 Gartner® Magic Quadrant™ for CSP 5G-Advanced Network Infrastructure Solutions",
-      "url": "https://www.huawei.com/en/news/2026/12/5ga-gartner-mq",
-      "sourceId": "huawei-newsroom",
-      "brandIds": [
-        "huawei"
-      ],
-      "publishedAt": "2026-12-22T08:30:08.071Z",
-      "type": "standard"
-    },
-    {
-      "id": "samsung-global-newsroom-432fddb2489ac936",
-      "headline": "Samsung: [Editorial] Trust: The Foundation of a True AI Companion",
-      "url": "https://news.samsung.com/global/editorial-trust-the-foundation-of-a-true-ai-companion",
-      "sourceId": "samsung-global-newsroom",
-      "brandIds": [
-        "samsung"
-      ],
-      "publishedAt": "2026-12-22T08:00:00.000Z",
       "type": "standard"
     }
   ]
