@@ -1,71 +1,170 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T19:47:20.717Z",
+  "updatedAt": "2026-12-25T23:56:12.370Z",
   "items": [
     {
-      "id": "huawei-newsroom-3bb8b9730ec9db82",
-      "headline": "Huawei, Zain Bahrain Seal Five-Year Strategic Framework to Build Experience-Leading 5G-A Network",
-      "url": "https://www.huawei.com/en/news/2026/12/gulf-zain-cooperation-5year",
+      "id": "huawei-newsroom-c650cd403badbd60",
+      "headline": "Huawei, NYP to set up first Huawei ICT academy in Singapore",
+      "url": "https://www.huawei.com/en/news/2018/2/first-huawei-ict-academy-singapore",
       "sourceId": "huawei-newsroom",
       "brandIds": [
         "huawei"
       ],
-      "publishedAt": "2026-12-24T18:34:30.868Z",
+      "publishedAt": "2026-12-25T22:20:54.395Z",
       "type": "standard"
     },
     {
-      "id": "huawei-newsroom-2165c68b890d5674",
-      "headline": "Zong, in Collaboration with Huawei, Has Deployed Pakistan's First Large-Scale 5G Indoor Network, Setting a Benchmark for the Digital National Gateway",
-      "url": "https://www.huawei.com/en/news/2026/12/lampsite-pakistan-indoor-5g",
+      "id": "huawei-newsroom-ac87f0accd8ee245",
+      "headline": "GlobalData and Huawei Release the High-Stability Core Network White Paper Unveiling the First Core Network Reliability Standard",
+      "url": "https://www.huawei.com/en/news/2023/12/highstability-corenetwork-whitepaper",
       "sourceId": "huawei-newsroom",
       "brandIds": [
         "huawei"
       ],
-      "publishedAt": "2026-12-24T17:45:58.748Z",
+      "publishedAt": "2026-12-25T22:20:54.344Z",
       "type": "standard"
     },
     {
-      "id": "samsung-global-newsroom-377b18170173f359",
-      "headline": "Samsung TV Plus Brings ‘The Nutcracker’ and ‘NANTA’ to 30 Countries",
-      "url": "https://news.samsung.com/global/samsung-tv-plus-brings-the-nutcracker-and-nanta-to-30-countries",
-      "sourceId": "samsung-global-newsroom",
-      "brandIds": [
-        "samsung"
-      ],
-      "publishedAt": "2026-12-24T08:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "huawei-newsroom-b752e35ff4530d0f",
-      "headline": "Huawei Named a Leader in the Gartner® Magic Quadrant™ for CSP 5G Core Network Infrastructure Solutions",
-      "url": "https://www.huawei.com/en/news/2025/10/5gc-mqleader",
+      "id": "huawei-newsroom-7bc2f237e2b21353",
+      "headline": "Huawei: Evolving to 5.5G Core, from Connectivity to Service Enablement",
+      "url": "https://www.huawei.com/en/news/2022/11/evolving-5-point-5g-core",
       "sourceId": "huawei-newsroom",
       "brandIds": [
         "huawei"
       ],
-      "publishedAt": "2026-12-23T15:37:02.961Z",
+      "publishedAt": "2026-12-25T22:20:54.343Z",
       "type": "standard"
     },
     {
-      "id": "samsung-global-newsroom-dcd1d9c0adbea896",
-      "headline": "[Infographic] From Smart TV to AI Screens: Samsung Opens a New Chapter for Television",
-      "url": "https://news.samsung.com/global/infographic-from-smart-tv-to-ai-screens-samsung-opens-a-new-chapter-for-television",
-      "sourceId": "samsung-global-newsroom",
+      "id": "huawei-newsroom-4f5be96c97905f82",
+      "headline": "Huawei and Baidu Sign MOU to Jointly Develop Indoor Mobile Internet",
+      "url": "https://www.huawei.com/en/news/2015/03/hw_415937",
+      "sourceId": "huawei-newsroom",
       "brandIds": [
-        "samsung"
+        "huawei"
       ],
-      "publishedAt": "2026-12-23T08:00:00.000Z",
+      "publishedAt": "2026-12-25T22:20:54.276Z",
       "type": "standard"
     },
     {
-      "id": "google-news-2c6e2407c6177a6a",
-      "headline": "Google: How we’re partnering with Japan’s creative community to build AI responsibly",
-      "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/",
-      "sourceId": "google-news",
+      "id": "huawei-newsroom-2ba4bd36ef38469e",
+      "headline": "Huawei Collaborates with Tsinghua University and the Chinese Academy of Sciences to Win a Total of Five Awards in the Low-Power Image Recognition Challenge",
+      "url": "https://www.huawei.com/en/news/2015/06/hw_441401",
+      "sourceId": "huawei-newsroom",
       "brandIds": [
-        "google"
+        "huawei"
       ],
-      "publishedAt": "2026-12-23T02:00:00.000Z",
+      "publishedAt": "2026-12-25T22:20:54.250Z",
+      "type": "standard"
+    },
+    {
+      "id": "huawei-newsroom-f4e2ce0374e47996",
+      "headline": "Huawei Recognized as a Leader in Gartner ® Magic Quadrant™ for Enterprise Storage Platforms, 2026",
+      "url": "https://www.huawei.com/en/news/2026/8/gartner-data-storage",
+      "sourceId": "huawei-newsroom",
+      "brandIds": [
+        "huawei"
+      ],
+      "publishedAt": "2026-12-25T22:20:54.176Z",
+      "type": "standard"
+    },
+    {
+      "id": "huawei-newsroom-04933dba62a1eca8",
+      "headline": "Huawei's Christopher Donley, OPEN-O TSC Chairman, Presents the OPEN-O Architecture at its first Webinar",
+      "url": "https://www.huawei.com/en/news/2016/7/the-open-o-architecture-at-its-first-webinar",
+      "sourceId": "huawei-newsroom",
+      "brandIds": [
+        "huawei"
+      ],
+      "publishedAt": "2026-12-25T22:20:54.131Z",
+      "type": "standard"
+    },
+    {
+      "id": "huawei-newsroom-4334801f7c90698a",
+      "headline": "Huawei holds Western Europe Partner Summit 2018: Win Together in the Digital Era",
+      "url": "https://www.huawei.com/en/news/2018/3/huawei-western-europe-partner-summit-2018",
+      "sourceId": "huawei-newsroom",
+      "brandIds": [
+        "huawei"
+      ],
+      "publishedAt": "2026-12-25T22:20:54.060Z",
+      "type": "standard"
+    },
+    {
+      "id": "huawei-newsroom-fc369626197de5e2",
+      "headline": "Huawei Launches the 5.5G Intelligent Core Network Solution to Empower More New Business",
+      "url": "https://www.huawei.com/en/news/2023/11/intelligent-corenetwork",
+      "sourceId": "huawei-newsroom",
+      "brandIds": [
+        "huawei"
+      ],
+      "publishedAt": "2026-12-25T22:20:54.058Z",
+      "type": "standard"
+    },
+    {
+      "id": "huawei-newsroom-94a20f6ca1d4de18",
+      "headline": "Huawei Li Peng: Powering a positive 5G business cycle and embracing 5.5G (5G-A)",
+      "url": "https://www.huawei.com/en/news/2023/10/huaweilipeng-5ga",
+      "sourceId": "huawei-newsroom",
+      "brandIds": [
+        "huawei"
+      ],
+      "publishedAt": "2026-12-25T22:20:54.037Z",
+      "type": "standard"
+    },
+    {
+      "id": "huawei-newsroom-32860c1df2f2354d",
+      "headline": "Huawei: Summit Explored Reshaping IT to Fuel Digital Banking Transformation",
+      "url": "https://www.huawei.com/en/news/2016/3/the-4th-global-fsi-summit",
+      "sourceId": "huawei-newsroom",
+      "brandIds": [
+        "huawei"
+      ],
+      "publishedAt": "2026-12-25T22:20:53.977Z",
+      "type": "standard"
+    },
+    {
+      "id": "huawei-newsroom-7e8edaeaaa70a4c9",
+      "headline": "Huawei: Leading New ICT to Build a Better Connected Grid",
+      "url": "https://www.huawei.com/en/news/2016/7/leading-new-ict",
+      "sourceId": "huawei-newsroom",
+      "brandIds": [
+        "huawei"
+      ],
+      "publishedAt": "2026-12-25T22:20:53.958Z",
+      "type": "standard"
+    },
+    {
+      "id": "huawei-newsroom-e4caeef28ac20341",
+      "headline": "Huawei Introduces ‘TechCity 2.0’ to Drive a Better Connected World",
+      "url": "https://www.huawei.com/en/news/2016/11/huawei-introduces-techcity2",
+      "sourceId": "huawei-newsroom",
+      "brandIds": [
+        "huawei"
+      ],
+      "publishedAt": "2026-12-25T22:20:53.733Z",
+      "type": "standard"
+    },
+    {
+      "id": "huawei-newsroom-05d4d3f14d7d1aea",
+      "headline": "Huawei Ethernet Switches Maintain Leading Position Globally and Hold Top Spot in China for Third Consecutive Year",
+      "url": "https://www.huawei.com/en/news/2018/4/ethernet-switches-top-third-consecutive-year",
+      "sourceId": "huawei-newsroom",
+      "brandIds": [
+        "huawei"
+      ],
+      "publishedAt": "2026-12-25T22:20:53.645Z",
+      "type": "standard"
+    },
+    {
+      "id": "huawei-newsroom-f2ce8dbfce3ecb01",
+      "headline": "Huawei 4.5G (TDD+) Awarded GTI Outstanding Contributions for Innovative Solution and Application and Innovative Technical Product",
+      "url": "https://www.huawei.com/en/news/2016/2/rong-huo-2xiang-gti-2015niandu-da-jiang",
+      "sourceId": "huawei-newsroom",
+      "brandIds": [
+        "huawei"
+      ],
+      "publishedAt": "2026-12-25T22:20:53.643Z",
       "type": "standard"
     }
   ]
