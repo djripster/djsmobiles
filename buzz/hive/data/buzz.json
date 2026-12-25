@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T13:37:09.281Z",
+  "updatedAt": "2026-12-25T19:47:20.717Z",
   "items": [
     {
       "id": "huawei-newsroom-3bb8b9730ec9db82",
@@ -66,61 +66,6 @@
         "google"
       ],
       "publishedAt": "2026-12-23T02:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-3dfee51dbd73b060",
-      "headline": "Google: How we got Gemini back to the frontier",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-22T19:20:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "huawei-newsroom-f0a2ff88468e6d42",
-      "headline": "Huawei and UNESCO Empowered Over 11,800 Students and Educators Worldwide through the UNESCO Campus programme",
-      "url": "https://www.huawei.com/en/news/2026/12/unesco-campus-programme",
-      "sourceId": "huawei-newsroom",
-      "brandIds": [
-        "huawei"
-      ],
-      "publishedAt": "2026-12-22T17:33:08.316Z",
-      "type": "standard"
-    },
-    {
-      "id": "samsung-global-newsroom-29af747f20c04b9f",
-      "headline": "Samsung To Unveil New Bespoke AI Appliances Designed To Make Better Use of Space and Time at CES 2027",
-      "url": "https://news.samsung.com/global/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027",
-      "sourceId": "samsung-global-newsroom",
-      "brandIds": [
-        "samsung"
-      ],
-      "publishedAt": "2026-12-22T17:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-1defb686200bc265",
-      "headline": "GM is building its new in-car OnStar assistant with Google Cloud and Gemini",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gm-onstar-gemini-cadillac-lyriq/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-22T16:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-31933db189ff79c6",
-      "headline": "Google: Bringing real-time security oversight to AI agents",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-22T14:30:00.000Z",
       "type": "standard"
     }
   ]
