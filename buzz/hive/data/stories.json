@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T08:01:13.461Z",
+  "updatedAt": "2026-12-28T18:57:21.818Z",
   "stories": [
+    {
+      "id": "google-news-bb655b0433d72ed2",
+      "headline": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "collectedAt": "2026-12-28T18:57:01.044Z",
+      "type": "standard"
+    },
     {
       "id": "huawei-newsroom-c650cd403badbd60",
       "headline": "Huawei, NYP to set up first Huawei ICT academy in Singapore",

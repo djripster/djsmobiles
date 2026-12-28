@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T08:01:13.498Z",
+  "updatedAt": "2026-12-28T18:57:21.871Z",
   "items": [
+    {
+      "id": "google-news-bb655b0433d72ed2",
+      "headline": "Google: 6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "type": "standard"
+    },
     {
       "id": "huawei-newsroom-c650cd403badbd60",
       "headline": "Huawei, NYP to set up first Huawei ICT academy in Singapore",
@@ -154,17 +165,6 @@
         "huawei"
       ],
       "publishedAt": "2026-12-25T22:20:53.645Z",
-      "type": "standard"
-    },
-    {
-      "id": "huawei-newsroom-f2ce8dbfce3ecb01",
-      "headline": "Huawei 4.5G (TDD+) Awarded GTI Outstanding Contributions for Innovative Solution and Application and Innovative Technical Product",
-      "url": "https://www.huawei.com/en/news/2016/2/rong-huo-2xiang-gti-2015niandu-da-jiang",
-      "sourceId": "huawei-newsroom",
-      "brandIds": [
-        "huawei"
-      ],
-      "publishedAt": "2026-12-25T22:20:53.643Z",
       "type": "standard"
     }
   ]
