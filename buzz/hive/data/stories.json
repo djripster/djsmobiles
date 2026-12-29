@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T18:57:21.818Z",
+  "updatedAt": "2026-12-29T02:21:39.661Z",
   "stories": [
     {
       "id": "google-news-bb655b0433d72ed2",
@@ -12,6 +12,18 @@
       ],
       "publishedAt": "2026-12-28T16:00:00.000Z",
       "collectedAt": "2026-12-28T18:57:01.044Z",
+      "type": "standard"
+    },
+    {
+      "id": "huawei-newsroom-7fd1f0ae438d831b",
+      "headline": "Huawei Now a Fifth-Time Customer's Choice in the 2026 Gartner® Peer Insights™ Voice of the Customer for Primary Storage Platforms",
+      "url": "https://www.huawei.com/en/news/2026/12/psp-customers-choice",
+      "sourceId": "huawei-newsroom",
+      "brandIds": [
+        "huawei"
+      ],
+      "publishedAt": "2026-12-28T14:36:56.345Z",
+      "collectedAt": "2026-12-29T02:21:39.660Z",
       "type": "standard"
     },
     {

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T18:57:21.871Z",
+  "updatedAt": "2026-12-29T02:21:39.697Z",
   "items": [
     {
       "id": "google-news-bb655b0433d72ed2",
@@ -14,157 +14,14 @@
       "type": "standard"
     },
     {
-      "id": "huawei-newsroom-c650cd403badbd60",
-      "headline": "Huawei, NYP to set up first Huawei ICT academy in Singapore",
-      "url": "https://www.huawei.com/en/news/2018/2/first-huawei-ict-academy-singapore",
+      "id": "huawei-newsroom-7fd1f0ae438d831b",
+      "headline": "Huawei Now a Fifth-Time Customer's Choice in the 2026 Gartner® Peer Insights™ Voice of the Customer for Primary Storage Platforms",
+      "url": "https://www.huawei.com/en/news/2026/12/psp-customers-choice",
       "sourceId": "huawei-newsroom",
       "brandIds": [
         "huawei"
       ],
-      "publishedAt": "2026-12-25T22:20:54.395Z",
-      "type": "standard"
-    },
-    {
-      "id": "huawei-newsroom-ac87f0accd8ee245",
-      "headline": "GlobalData and Huawei Release the High-Stability Core Network White Paper Unveiling the First Core Network Reliability Standard",
-      "url": "https://www.huawei.com/en/news/2023/12/highstability-corenetwork-whitepaper",
-      "sourceId": "huawei-newsroom",
-      "brandIds": [
-        "huawei"
-      ],
-      "publishedAt": "2026-12-25T22:20:54.344Z",
-      "type": "standard"
-    },
-    {
-      "id": "huawei-newsroom-7bc2f237e2b21353",
-      "headline": "Huawei: Evolving to 5.5G Core, from Connectivity to Service Enablement",
-      "url": "https://www.huawei.com/en/news/2022/11/evolving-5-point-5g-core",
-      "sourceId": "huawei-newsroom",
-      "brandIds": [
-        "huawei"
-      ],
-      "publishedAt": "2026-12-25T22:20:54.343Z",
-      "type": "standard"
-    },
-    {
-      "id": "huawei-newsroom-4f5be96c97905f82",
-      "headline": "Huawei and Baidu Sign MOU to Jointly Develop Indoor Mobile Internet",
-      "url": "https://www.huawei.com/en/news/2015/03/hw_415937",
-      "sourceId": "huawei-newsroom",
-      "brandIds": [
-        "huawei"
-      ],
-      "publishedAt": "2026-12-25T22:20:54.276Z",
-      "type": "standard"
-    },
-    {
-      "id": "huawei-newsroom-2ba4bd36ef38469e",
-      "headline": "Huawei Collaborates with Tsinghua University and the Chinese Academy of Sciences to Win a Total of Five Awards in the Low-Power Image Recognition Challenge",
-      "url": "https://www.huawei.com/en/news/2015/06/hw_441401",
-      "sourceId": "huawei-newsroom",
-      "brandIds": [
-        "huawei"
-      ],
-      "publishedAt": "2026-12-25T22:20:54.250Z",
-      "type": "standard"
-    },
-    {
-      "id": "huawei-newsroom-f4e2ce0374e47996",
-      "headline": "Huawei Recognized as a Leader in Gartner ® Magic Quadrant™ for Enterprise Storage Platforms, 2026",
-      "url": "https://www.huawei.com/en/news/2026/8/gartner-data-storage",
-      "sourceId": "huawei-newsroom",
-      "brandIds": [
-        "huawei"
-      ],
-      "publishedAt": "2026-12-25T22:20:54.176Z",
-      "type": "standard"
-    },
-    {
-      "id": "huawei-newsroom-04933dba62a1eca8",
-      "headline": "Huawei's Christopher Donley, OPEN-O TSC Chairman, Presents the OPEN-O Architecture at its first Webinar",
-      "url": "https://www.huawei.com/en/news/2016/7/the-open-o-architecture-at-its-first-webinar",
-      "sourceId": "huawei-newsroom",
-      "brandIds": [
-        "huawei"
-      ],
-      "publishedAt": "2026-12-25T22:20:54.131Z",
-      "type": "standard"
-    },
-    {
-      "id": "huawei-newsroom-4334801f7c90698a",
-      "headline": "Huawei holds Western Europe Partner Summit 2018: Win Together in the Digital Era",
-      "url": "https://www.huawei.com/en/news/2018/3/huawei-western-europe-partner-summit-2018",
-      "sourceId": "huawei-newsroom",
-      "brandIds": [
-        "huawei"
-      ],
-      "publishedAt": "2026-12-25T22:20:54.060Z",
-      "type": "standard"
-    },
-    {
-      "id": "huawei-newsroom-fc369626197de5e2",
-      "headline": "Huawei Launches the 5.5G Intelligent Core Network Solution to Empower More New Business",
-      "url": "https://www.huawei.com/en/news/2023/11/intelligent-corenetwork",
-      "sourceId": "huawei-newsroom",
-      "brandIds": [
-        "huawei"
-      ],
-      "publishedAt": "2026-12-25T22:20:54.058Z",
-      "type": "standard"
-    },
-    {
-      "id": "huawei-newsroom-94a20f6ca1d4de18",
-      "headline": "Huawei Li Peng: Powering a positive 5G business cycle and embracing 5.5G (5G-A)",
-      "url": "https://www.huawei.com/en/news/2023/10/huaweilipeng-5ga",
-      "sourceId": "huawei-newsroom",
-      "brandIds": [
-        "huawei"
-      ],
-      "publishedAt": "2026-12-25T22:20:54.037Z",
-      "type": "standard"
-    },
-    {
-      "id": "huawei-newsroom-32860c1df2f2354d",
-      "headline": "Huawei: Summit Explored Reshaping IT to Fuel Digital Banking Transformation",
-      "url": "https://www.huawei.com/en/news/2016/3/the-4th-global-fsi-summit",
-      "sourceId": "huawei-newsroom",
-      "brandIds": [
-        "huawei"
-      ],
-      "publishedAt": "2026-12-25T22:20:53.977Z",
-      "type": "standard"
-    },
-    {
-      "id": "huawei-newsroom-7e8edaeaaa70a4c9",
-      "headline": "Huawei: Leading New ICT to Build a Better Connected Grid",
-      "url": "https://www.huawei.com/en/news/2016/7/leading-new-ict",
-      "sourceId": "huawei-newsroom",
-      "brandIds": [
-        "huawei"
-      ],
-      "publishedAt": "2026-12-25T22:20:53.958Z",
-      "type": "standard"
-    },
-    {
-      "id": "huawei-newsroom-e4caeef28ac20341",
-      "headline": "Huawei Introduces ‘TechCity 2.0’ to Drive a Better Connected World",
-      "url": "https://www.huawei.com/en/news/2016/11/huawei-introduces-techcity2",
-      "sourceId": "huawei-newsroom",
-      "brandIds": [
-        "huawei"
-      ],
-      "publishedAt": "2026-12-25T22:20:53.733Z",
-      "type": "standard"
-    },
-    {
-      "id": "huawei-newsroom-05d4d3f14d7d1aea",
-      "headline": "Huawei Ethernet Switches Maintain Leading Position Globally and Hold Top Spot in China for Third Consecutive Year",
-      "url": "https://www.huawei.com/en/news/2018/4/ethernet-switches-top-third-consecutive-year",
-      "sourceId": "huawei-newsroom",
-      "brandIds": [
-        "huawei"
-      ],
-      "publishedAt": "2026-12-25T22:20:53.645Z",
+      "publishedAt": "2026-12-28T14:36:56.345Z",
       "type": "standard"
     }
   ]
