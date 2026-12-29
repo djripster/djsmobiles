@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T02:21:39.697Z",
+  "updatedAt": "2026-12-29T10:49:06.843Z",
   "items": [
+    {
+      "id": "samsung-global-newsroom-48798df2d91db592",
+      "headline": "Samsung To Showcase C-Lab Startups at CES 2027",
+      "url": "https://news.samsung.com/global/samsung-to-showcase-c-lab-startups-at-ces-2027",
+      "sourceId": "samsung-global-newsroom",
+      "brandIds": [
+        "samsung"
+      ],
+      "publishedAt": "2026-12-29T08:00:00.000Z",
+      "type": "standard"
+    },
     {
       "id": "google-news-bb655b0433d72ed2",
       "headline": "Google: 6 ways to stick to your 2027 resolutions with Search",
@@ -22,6 +33,28 @@
         "huawei"
       ],
       "publishedAt": "2026-12-28T14:36:56.345Z",
+      "type": "standard"
+    },
+    {
+      "id": "samsung-global-newsroom-2544d49ac5525cca",
+      "headline": "Samsung To Showcase Diverse HVAC Solutions at CES 2027",
+      "url": "https://news.samsung.com/global/samsung-to-showcase-diverse-hvac-solutions-at-ces-2027",
+      "sourceId": "samsung-global-newsroom",
+      "brandIds": [
+        "samsung"
+      ],
+      "publishedAt": "2026-12-28T08:00:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "samsung-global-newsroom-fccc9cd412269062",
+      "headline": "Samsung: [Editorial] Reimagining Television in the Age of Agentic AI",
+      "url": "https://news.samsung.com/global/reimagining-television-in-the-age-of-agentic-ai",
+      "sourceId": "samsung-global-newsroom",
+      "brandIds": [
+        "samsung"
+      ],
+      "publishedAt": "2026-12-28T08:00:00.000Z",
       "type": "standard"
     }
   ]
