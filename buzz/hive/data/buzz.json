@@ -1,7 +1,40 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T10:49:06.843Z",
+  "updatedAt": "2026-12-29T18:47:17.206Z",
   "items": [
+    {
+      "id": "google-news-2270658696fa7f50",
+      "headline": "Google: 60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-3a38614c1e110685",
+      "headline": "Google: The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "type": "standard"
+    },
+    {
+      "id": "google-news-06faff96d109c16e",
+      "headline": "Google: Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "sourceId": "google-news",
+      "brandIds": [
+        "google"
+      ],
+      "publishedAt": "2026-12-29T14:00:00.000Z",
+      "type": "standard"
+    },
     {
       "id": "samsung-global-newsroom-48798df2d91db592",
       "headline": "Samsung To Showcase C-Lab Startups at CES 2027",
