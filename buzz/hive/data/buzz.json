@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T10:42:18.732Z",
+  "updatedAt": "2026-12-31T18:40:09.623Z",
   "items": [
     {
       "id": "google-news-2270658696fa7f50",
@@ -44,28 +44,6 @@
         "samsung"
       ],
       "publishedAt": "2026-12-29T08:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-bb655b0433d72ed2",
-      "headline": "Google: 6 ways to stick to your 2027 resolutions with Search",
-      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-28T16:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "huawei-newsroom-7fd1f0ae438d831b",
-      "headline": "Huawei Now a Fifth-Time Customer's Choice in the 2026 Gartner® Peer Insights™ Voice of the Customer for Primary Storage Platforms",
-      "url": "https://www.huawei.com/en/news/2026/12/psp-customers-choice",
-      "sourceId": "huawei-newsroom",
-      "brandIds": [
-        "huawei"
-      ],
-      "publishedAt": "2026-12-28T14:36:56.345Z",
       "type": "standard"
     }
   ]
