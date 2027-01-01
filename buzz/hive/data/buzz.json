@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T00:26:00.444Z",
+  "updatedAt": "2027-01-01T08:09:50.071Z",
   "items": [
     {
       "id": "google-news-2270658696fa7f50",
@@ -33,17 +33,6 @@
         "google"
       ],
       "publishedAt": "2026-12-29T14:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "samsung-global-newsroom-48798df2d91db592",
-      "headline": "Samsung To Showcase C-Lab Startups at CES 2027",
-      "url": "https://news.samsung.com/global/samsung-to-showcase-c-lab-startups-at-ces-2027",
-      "sourceId": "samsung-global-newsroom",
-      "brandIds": [
-        "samsung"
-      ],
-      "publishedAt": "2026-12-29T08:00:00.000Z",
       "type": "standard"
     }
   ]
