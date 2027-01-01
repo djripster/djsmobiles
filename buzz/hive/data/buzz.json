@@ -1,39 +1,5 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T08:09:50.071Z",
-  "items": [
-    {
-      "id": "google-news-2270658696fa7f50",
-      "headline": "Google: 60 of our biggest announcements in 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-29T15:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-3a38614c1e110685",
-      "headline": "Google: The latest AI news we announced in December 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-29T15:00:00.000Z",
-      "type": "standard"
-    },
-    {
-      "id": "google-news-06faff96d109c16e",
-      "headline": "Google: Unauthorized exfiltration from a testing environment",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "sourceId": "google-news",
-      "brandIds": [
-        "google"
-      ],
-      "publishedAt": "2026-12-29T14:00:00.000Z",
-      "type": "standard"
-    }
-  ]
+  "updatedAt": "2027-01-01T16:37:46.080Z",
+  "items": []
 }
